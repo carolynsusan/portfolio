@@ -1,0 +1,363 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+  color: azure;
+  align-items: center;
+  padding: 15px;
+}
+.logo {
+  color: cornflowerblue;
+  font-weight: bold;
+  font-size: 35px;
+}
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+.nav-links a {
+  text-decoration: none;
+  font-size: 20px;
+  color: aqua;
+  transition: color 0.5s ease;
+}
+.nav-links a:hover {
+  color: crimson;
+}
+
+/* HERO SECTION */
+.hero-section {
+  background: #020024;
+  background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 29%, rgba(255, 0, 119, 1) 100%);
+  padding: 150px 20px;
+  text-align: center;
+}
+.hero-title {
+  font-size: 70px;
+  margin-bottom: 20px;
+  animation: fadeInUp 1s ease;
+}
+.tagline {
+  animation: fadeInUp 1.3s ease;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+.hero-buttons {
+  color: black;
+  animation: fadeInUp 3s ease;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.btn {
+  border: 2px solid transparent;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  color: black;
+  margin: 0 5px;
+}
+.btn-primary {
+  background: aqua;
+}
+.btn-primary:hover {
+  background: transparent;
+  border: 1px aqua solid;
+  color: azure;
+}
+.btn-secondary {
+  background: transparent;
+  border: 1px solid aqua;
+  color: azure;
+}
+.btn-secondary:hover {
+  background-color: aqua;
+  color: black;
+}
+
+/* ABOUT SECTION */
+.about-section {
+  background-color: black;
+  text-align: center;
+}
+.about-content {
+  display: flex;
+  justify-content: space-evenly;
+}
+.about-section h2 {
+  color: darkblue;
+  margin-bottom: 20px;
+}
+.about-text {
+  padding-top: 120px;
+  color: rgb(138, 77, 77);
+  font-size: 25px;
+}
+.figcaption {
+  color: brown;
+}
+
+/* SKILLS SECTION */
+.skills-section {
+  background: black;
+  color: aqua;
+}
+.skills-grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+  padding-bottom: 20px;
+}
+.skill-item {
+  border: 2px solid white;
+  border-radius: 3px;
+  padding: 10px;
+}
+.skills-section h2 {
+  font-size: 25px;
+  padding: 20px;
+}
+
+/* PROJECTS SECTION */
+.project-grid {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  text-align: center;
+  padding: 30px;
+  background-color: black;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.projects h2 {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 30px;
+}
+.project-card {
+  border: 2px solid darkblue;
+  padding: 30px;
+  background-color: darkblue;
+  border-radius: 20px;
+}
+.project-card img {
+  height: 250px;
+  width: 250px;
+  border-radius: 20px;
+}
+.project-card:hover {
+  border: 2px solid darkblue;
+  background-color: transparent;
+  border-radius: 20px;
+  color: black;
+}
+.project-card p {
+  color: bisque;
+}
+.project-tags {
+  color: chocolate;
+  margin-bottom: 10px;
+}
+.project-card h3 {
+  color: rgb(255, 255, 255);
+}
+
+.button {
+  color: rgb(56, 7, 56);
+  text-decoration: none;
+  border: 2px solid darkred;
+  padding: 8px;
+  border-radius: 3px;
+  background-color: rgb(17, 192, 192);
+}
+
+/* CONTACT SECTION */
+.contact-section {
+  background: url("https://png.pngtree.com/thumb_back/fh260/background/20201009/pngtree-science-or-technology-background-with-dynamic-particles-trendy-colorful-design-template-image_406781.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100vh;
+}
+.form-group label {
+  margin-bottom: 20px;
+  color: aqua;
+  font-weight: bold;
+  display: block;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px;
+  border: 2px solid black;
+  border-radius: 10px;
+  font-size: 15px;
+}
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: aqua;
+}
+section h2 {
+  margin-bottom: 50px;
+  text-align: center;
+}
+section {
+  padding: 80px 20px;
+}
+#contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+}
+#submit {
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: bold;
+  background-color: aqua;
+  cursor: pointer;
+}
+#submit:hover {
+  background-color: transparent;
+  border: 2px solid aqua;
+  color: white;
+}
+.form-group input:hover,
+.form-group textarea:hover {
+  border: 2px solid aqua;
+}
+.contact-section h2 {
+  color: azure;
+  font-size: 30px;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  background-color: black;
+  padding: 60px;
+}
+footer p {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 50px;
+}
+footer a {
+  text-decoration: none;
+  color: cornflowerblue;
+  padding: 20px;
+  border: 1px solid cornflowerblue;
+  border-radius: 8px;
+  margin: 0 10px;
+}
+
+/* LIGHT THEME OVERRIDES */
+body.light-theme {
+  background-color: whitesmoke;
+  color: rgb(12, 12, 184);
+}
+body.light-theme .navbar {
+  background-color: azure;
+  color: rgb(23, 38, 67);
+}
+body.light-theme .logo {
+  color: rgb(4, 92, 92);
+}
+body.light-theme .nav-links a {
+  color: rgb(4, 92, 92);
+}
+body.light-theme .nav-links a:hover {
+  color: red;
+}
+body.light-theme .hero-section {
+  background: linear-gradient(90deg, rgb(79, 65, 110) 0%, rgb(209, 84, 153) 29%, rgb(236, 232, 234) 100%);
+}
+body.light-theme .hero-title,
+body.light-theme .tagline,
+body.light-theme .about-section h2,
+body.light-theme .about-text,
+body.light-theme .figcaption,
+body.light-theme .skills-section,
+body.light-theme .projects h2,
+body.light-theme footer p,
+body.light-theme #footer a {
+  color: rgb(4, 92, 92);
+}
+body.light-theme .btn-primary {
+  background-color: rgb(92, 206, 252);
+  color: rgb(106, 106, 165);
+}
+body.light-theme .btn-primary:hover {
+  background-color: transparent;
+  border-color: rgb(54, 211, 250);
+  color: rgb(54, 211, 250);
+}
+body.light-theme .btn-secondary {
+  background-color: transparent;
+  border-color: rgb(54, 211, 250);
+  color: rgb(54, 211, 250);
+}
+body.light-theme .btn-secondary:hover {
+  background-color: rgb(92, 206, 252);
+  color: rgb(106, 106, 165);
+}
+body.light-theme .about-section,
+body.light-theme .project-grid,
+body.light-theme .project-card,
+body.light-theme footer {
+  background-color: azure;
+}
+body.light-theme .skill-item {
+  background-color: aliceblue;
+  border-color: rgb(54, 211, 250);
+  color: rgb(54, 211, 250);
+}
+body.light-theme .project-card {
+  border-color: rgb(65, 135, 135);
+}
+body.light-theme .project-card:hover {
+  background-color: rgb(134, 190, 190);
+  border-color: rgb(152, 175, 175);
+}
+body.light-theme .project-card h3 {
+  color: darkorange;
+}
+body.light-theme .project-card p {
+  color: grey;
+}
+body.light-theme .project-tags {
+  color: darkred;
+}
+body.light-theme .contact-section {
+  background: linear-gradient(90deg, rgb(79, 65, 110) 0%, rgb(209, 84, 153) 29%, rgb(236, 232, 234) 100%);
+}
+body.light-theme .form-group label,
+body.light-theme .contact-section h2 {
+  color: darkcyan;
+}
+body.light-theme .form-group input,
+body.light-theme .form-group textarea {
+  background-color: azure;
+  color: darkcyan;
+}
+body.light-theme .form-group input:focus,
+body.light-theme .form-group textarea:focus {
+  border-color: rgb(49, 85, 102);
+}
+body.light-theme #footer a {
+  border-color: darkcyan;
+}
